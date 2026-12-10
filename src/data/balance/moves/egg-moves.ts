@@ -594,4 +594,7 @@ export const speciesEggMoves = {
   [SpeciesId.PALDEA_TAUROS]: [MoveId.U_TURN, MoveId.SUCKER_PUNCH, MoveId.HORN_LEECH, MoveId.THUNDEROUS_KICK],
   [SpeciesId.PALDEA_WOOPER]: [MoveId.STONE_AXE, MoveId.RECOVER, MoveId.BANEFUL_BUNKER, MoveId.BARB_BARRAGE],
   [SpeciesId.BLOODMOON_URSALUNA]: [MoveId.NASTY_PLOT, MoveId.ROCK_POLISH, MoveId.SANDSEAR_STORM, MoveId.BOOMBURST],
+  [SpeciesId.BROWT]: [MoveId.GIGA_DRAIN, MoveId.GUNK_SHOT, MoveId.EARTH_POWER, MoveId.SAPPY_SEED],
+  [SpeciesId.POMBON]: [MoveId.DRAGON_DANCE, MoveId.AEROBLAST, MoveId.EARTH_POWER, MoveId.BITTER_BLADE],
+  [SpeciesId.GECQUA]: [MoveId.AURA_SPHERE, MoveId.ARMOR_CANNON, MoveId.SHORE_UP, MoveId.ORIGIN_PULSE],
 } as const satisfies Record<Exclude<StarterSpeciesId, SpeciesId.PIKACHU>, [MoveId, MoveId, MoveId, MoveId]>;
